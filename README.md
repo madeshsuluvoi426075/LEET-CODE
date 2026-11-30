@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0605-can-place-flowers) |
+| [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
@@ -35,10 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0409-longest-palindrome) |
+| [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 ## Two Pointers
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
+| [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 ## Quicksort
 |  |
 | ------- |
