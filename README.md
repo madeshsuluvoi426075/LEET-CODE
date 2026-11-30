@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 ## Two Pointers
 |  |
 | ------- |
