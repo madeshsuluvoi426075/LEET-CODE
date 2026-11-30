@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Greedy
 |  |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
