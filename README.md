@@ -4,15 +4,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Counting Sort
 |  |
@@ -26,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0409-longest-palindrome) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
