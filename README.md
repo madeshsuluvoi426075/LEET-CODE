@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Hash Table
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Two Pointers
 |  |
 | ------- |
