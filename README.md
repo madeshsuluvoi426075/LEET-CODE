@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Greedy
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
@@ -29,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Counting Sort
 |  |
