@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Greedy
 |  |
@@ -20,12 +21,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0942-di-string-match) |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0561-array-partition) |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Counting Sort
 |  |
@@ -52,4 +55,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
+## Math
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/madeshsuluvoi426075/LEET-CODE/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
